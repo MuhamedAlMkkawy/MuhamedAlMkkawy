@@ -28,7 +28,7 @@ I have 4+ years of experience building scalable web apps and APIs with Node.js, 
   <tr>
     <td align="center" width="25%"><h3>4+</h3>years building production web apps</td>
     <td align="center" width="25%"><h3>100+</h3>repositories, public and private</td>
-    <td align="center" width="25%"><h3>8</h3>featured projects below, most with live demos</td>
+    <td align="center" width="25%"><h3>7</h3>featured projects below, most with live demos</td>
     <td align="center" width="25%"><h3>SaaS · ERP · Fintech</h3>business systems experience</td>
   </tr>
 </table>
@@ -50,15 +50,6 @@ I have 4+ years of experience building scalable web apps and APIs with Node.js, 
 ## Projects
 
 Click a project to open its details and links.
-
-<details>
-<summary><b>Maha Plan — <span dir="rtl">مخطط المها العقاري</span></b> &nbsp;·&nbsp; <i>Real estate sales and price quotes</i></summary>
-
-> Arabic real estate sales and price-quotation portal for the Al-Maha plan (No. 4047), fully developed and designed with AI-assisted tools.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0b7a5e?style=for-the-badge&logo=vercel&logoColor=white)](https://maha-plan.vercel.app/)
-
-</details>
 
 <details>
 <summary><b>Mzadaty</b> &nbsp;·&nbsp; <i>Auction management dashboard</i></summary>
